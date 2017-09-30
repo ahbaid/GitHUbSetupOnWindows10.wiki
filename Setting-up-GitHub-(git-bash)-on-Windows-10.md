@@ -69,30 +69,30 @@ https://github.com/ahbaid/GitHUbSetupOnWindows10/blob/master/screen-shots/06-git
     ahbaidg@ahbaid MINGW32 ~
     $ mkdir -p .ssh
 
-`ahbaidg@ahbaid MINGW32 ~
-`$ ssh-keygen.exe -t rsa
-`Generating public/private rsa key pair.
-`Enter file in which to save the key (/c/Users/ahbaidg/.ssh/id_rsa): github_rsa
-`Enter passphrase (empty for no passphrase):
-`Enter same passphrase again:
-`Your identification has been saved in github_rsa.
-`Your public key has been saved in github_rsa.pub.
-`The key fingerprint is:`
-`SHA256:F0VXERJ5RfIWVdsxGXob/d9K93+HP4b9fwKDLpVp4HE ahbaidg@ahbaid`
-`The key's randomart image is:`
-`+---[RSA 2048]----+`
-`|           .oo=X#|`
-`|           . oo=B|`
-`|          .  ..+=|`
-`|        o E.  ..+|`
-`|       .S+.+   ..|`
-`|        ..* o   o|`
-`|         +   o+.+|`
-`|        . .  oo*=|`
-`|         .    oo#|`
-`+----[SHA256]-----+`
+    ahbaidg@ahbaid MINGW32 ~
+    $ ssh-keygen.exe -t rsa
+    Generating public/private rsa key pair.
+    Enter file in which to save the key (/c/Users/ahbaidg/.ssh/id_rsa): github_rsa
+    Enter passphrase (empty for no passphrase):
+    Enter same passphrase again:
+    Your identification has been saved in github_rsa.
+    Your public key has been saved in github_rsa.pub.
+    The key fingerprint is:`
+    SHA256:F0VXERJ5RfIWVdsxGXob/d9K93+HP4b9fwKDLpVp4HE ahbaidg@ahbaid`
+    The key's randomart image is:`
+    +---[RSA 2048]----+`
+    |           .oo=X#|`
+    |           . oo=B|`
+    |          .  ..+=|`
+    |        o E.  ..+|`
+    |       .S+.+   ..|`
+    |        ..* o   o|`
+    |         +   o+.+|`
+    |        . .  oo*=|`
+    |         .    oo#|`
+    +----[SHA256]-----+`
 
-`ahbaidg@ahbaid MINGW32 ~`
+    ahbaidg@ahbaid MINGW32 ~
 `$ ls -al github*`
 `-rw-r--r-- 1 ahbaidg 197121 1679 Sep 30 12:45 github_rsa`
 `-rw-r--r-- 1 ahbaidg 197121  396 Sep 30 12:45 github_rsa.pub`
