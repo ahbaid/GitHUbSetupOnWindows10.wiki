@@ -137,26 +137,26 @@ https://github.com/ahbaid/GitHUbSetupOnWindows10/blob/master/screen-shots/06-git
 ## 5. Setup your SSH config file
 ***
 * Specify the Identity file
-   ahbaidg@ahbaid MINGW32 ~/.ssh
-   $ cat ~/.ssh/config
-   Host github.com
-      HostName github.com
-      IdentityFile ~/.ssh/github_rsa
-
-   ahbaidg@ahbaid MINGW32 ~/.ssh
-   $ cd
-   
-   ahbaidg@ahbaid MINGW32 ~
-   $ pwd
-   /c/Users/ahbaidg
+    ahbaidg@ahbaid MINGW32 ~/.ssh
+    $ cat ~/.ssh/config
+    Host github.com
+       HostName github.com
+       IdentityFile ~/.ssh/github_rsa
+ 
+    ahbaidg@ahbaid MINGW32 ~/.ssh
+    $ cd
+    
+    ahbaidg@ahbaid MINGW32 ~
+    $ pwd
+    /c/Users/ahbaidg
 
 ## 6. Validate your SSH connection to GitHub
 ***
-    ahbaidg@ahbaid MINGW32 ~
-    $ ssh git@github.com
-    PTY allocation request failed on channel 0
-    Hi ahbaid! You've successfully authenticated, but GitHub does not provide shell access.
-    Connection to github.com closed.
+     ahbaidg@ahbaid MINGW32 ~
+     $ ssh git@github.com
+     PTY allocation request failed on channel 0
+     Hi ahbaid! You've successfully authenticated, but GitHub does not provide shell access.
+     Connection to github.com closed.
     
 ## 7. Clone a Repository
 ***
