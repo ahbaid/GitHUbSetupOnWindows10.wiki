@@ -6,6 +6,7 @@
 
 ## High Level Process:
 1. Download the Windows 10 Git Software
+![](https://github.com/ahbaid/GitHUbSetupOnWindows10/blob/master/screen-shots/01-git-download.png)
 2. Run the installer, install git-bash
 3. Generate your SSH keys
 4. Upload your SSH keys to GitHub
