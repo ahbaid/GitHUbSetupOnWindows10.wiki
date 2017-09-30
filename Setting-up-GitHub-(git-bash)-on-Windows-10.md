@@ -62,21 +62,21 @@ https://github.com/ahbaid/GitHUbSetupOnWindows10/blob/master/screen-shots/06-git
 
 ## 3. Generate your SSH keys
 ***
-`ahbaidg@ahbaid MINGW32 ~`
-`$ pwd`
-`/c/Users/ahbaidg`
+    ahbaidg@ahbaid MINGW32 ~
+    $ pwd
+    /c/Users/ahbaidg
 
-`ahbaidg@ahbaid MINGW32 ~`
-`$ mkdir -p .ssh`
+    ahbaidg@ahbaid MINGW32 ~
+    $ mkdir -p .ssh
 
-`ahbaidg@ahbaid MINGW32 ~`
-`$ ssh-keygen.exe -t rsa`
-`Generating public/private rsa key pair.`
-`Enter file in which to save the key (/c/Users/ahbaidg/.ssh/id_rsa): github_rsa`
-`Enter passphrase (empty for no passphrase):`
-`Enter same passphrase again:`
-`Your identification has been saved in github_rsa.`
-`Your public key has been saved in github_rsa.pub.`
+`ahbaidg@ahbaid MINGW32 ~
+`$ ssh-keygen.exe -t rsa
+`Generating public/private rsa key pair.
+`Enter file in which to save the key (/c/Users/ahbaidg/.ssh/id_rsa): github_rsa
+`Enter passphrase (empty for no passphrase):
+`Enter same passphrase again:
+`Your identification has been saved in github_rsa.
+`Your public key has been saved in github_rsa.pub.
 `The key fingerprint is:`
 `SHA256:F0VXERJ5RfIWVdsxGXob/d9K93+HP4b9fwKDLpVp4HE ahbaidg@ahbaid`
 `The key's randomart image is:`
@@ -121,6 +121,7 @@ https://github.com/ahbaid/GitHUbSetupOnWindows10/blob/master/screen-shots/06-git
 `Host github.com`
    `HostName github.com`
    `IdentityFile ~/.ssh/github_rsa`
+
 
 ## 4. Upload your SSH keys to GitHub
 ***
