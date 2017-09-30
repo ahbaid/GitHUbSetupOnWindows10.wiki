@@ -136,13 +136,6 @@ https://github.com/ahbaid/GitHUbSetupOnWindows10/blob/master/screen-shots/06-git
 
 ## 5. Setup your SSH config file
 ***
-* Specify the Identity file
-    ahbaidg@ahbaid MINGW32 ~/.ssh
-    $ cat ~/.ssh/config
-    Host github.com
-       HostName github.com
-       IdentityFile ~/.ssh/github_rsa
- 
 
 ## 6. Validate your SSH connection to GitHub
 ***
