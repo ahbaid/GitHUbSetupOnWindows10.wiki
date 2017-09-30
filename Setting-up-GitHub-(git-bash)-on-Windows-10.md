@@ -143,12 +143,6 @@ https://github.com/ahbaid/GitHUbSetupOnWindows10/blob/master/screen-shots/06-git
        HostName github.com
        IdentityFile ~/.ssh/github_rsa
  
-    ahbaidg@ahbaid MINGW32 ~/.ssh
-    $ cd
-    
-    ahbaidg@ahbaid MINGW32 ~
-    $ pwd
-    /c/Users/ahbaidg
 
 ## 6. Validate your SSH connection to GitHub
 ***
